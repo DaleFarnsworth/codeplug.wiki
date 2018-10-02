@@ -4,7 +4,7 @@ The intent of this wiki is to document the operation of editcp, including non-ob
 Please update this wiki with any helpful information.
 
 Menu Items
-* [File](Menu File)
+* [File](Menu--File)
 * Edit
 * Radio
 * Windows
