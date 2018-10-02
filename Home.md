@@ -9,3 +9,9 @@ Menu
 * [Radio](Menu--Edit)
 * [Windows](Menu--Windows)
 * [Help](Menu--Help)
+
+Non-obvious features
+* Selecting multiple records
+* Reordering records
+* Copying records
+* Changing a field on multiple records
