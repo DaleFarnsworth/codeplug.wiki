@@ -12,6 +12,6 @@ Menu
 
 Non-obvious features
 * [Selecting multiple records](Select-multiple-records)
-* [Reordering records](Reordering records)
-* [Copying records](Copying records)
-* [Changing a field on multiple records](Change multiple records field)
+* [Reordering records](Reordering-records)
+* [Copying records](Copying-records)
+* [Changing a field on multiple records](Changing-a-field-on-multiple-records)
