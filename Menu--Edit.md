@@ -1,14 +1,14 @@
 ## Menu->Edit
 
-* [Basic Information](Menu->Edit->BasicInformation)
-* [General Settings](Menu->Edit->GeneralSettings)
-* [Menu Items](Menu->Edit->MenuItems)
-* [Buttons](Menu->Edit->Buttons)
-* [Text Messages](Menu->Edit->TextMessages)
-* [Privacy Settings](Menu->Edit->PrivacySettings)
-* [Channels](Menu->Edit->Channels)
-* [Contacts](Menu->Edit->Contacts)
-* [Rx Group Settings](Menu->Edit->RxGroupSettings)
-* [Scan Lists](Menu->Edit->ScanLists)
-* [Zones](Menu->Edit->Zones)
-* [GPS Systems](Menu->Edit->GPSSystems)
+* Basic Information
+* General Settings
+* Menu Items
+* Buttons
+* Text Messages
+* Privacy Settings
+* Channels
+* Contacts
+* Rx Group Settings
+* Scan Lists
+* Zones
+* GPS Systems
