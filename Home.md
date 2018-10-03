@@ -6,7 +6,7 @@ Please update this wiki with any helpful information.  You will need to be logge
 Menu
 * [File](Menu--File)
 * [Edit](Menu--Edit)
-* [Radio](Menu--Edit)
+* [Radio](Menu--Radio)
 * [Windows](Menu--Windows)
 * [Help](Menu--Help)
 
