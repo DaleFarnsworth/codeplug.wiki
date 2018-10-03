@@ -11,7 +11,7 @@ Menu
 * [Help](Menu--Help)
 
 Non-obvious features
-* Selecting multiple records
-* Reordering records
-* Copying records
-* Changing a field on multiple records
+* [Selecting multiple records](Select multiple records)
+* [Reordering records](Reordering records)
+* [Copying records](Copying records)
+* [Changing a field on multiple records](Change multiple records field)
