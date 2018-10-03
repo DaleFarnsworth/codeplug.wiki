@@ -1,1 +1,0 @@
-Menu->File->Convert codeplug to new radio type
