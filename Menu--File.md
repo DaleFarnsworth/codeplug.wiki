@@ -1,12 +1,12 @@
 ## Menu->File
-* [New...](Menu--File--New)
-* [Open...](Menu--File--Open)
-* [Open Recent...](Menu--File--OpenRecent)
-* [Revert](Menu--File--Revert)
-* [Convert codeplug to new radio type...](Menu--File--ConvertCodeplug)
-* [Import...](Menu--File--Import)
-* [Export...](Menu--File--Export)
-* [Save](Menu--File--Save)
-* [Save As...](Menu--File--SaveAs)
-* [Close](Menu--File--Close)
-* [Quit](Menu--File--Quit)
+* New...
+* Open...
+* Open Recent...
+* Revert
+* Convert codeplug to new radio type...
+* Import...
+* Export...
+* Save
+* Save As...
+* Close
+* Quit
